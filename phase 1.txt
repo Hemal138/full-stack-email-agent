@@ -1,0 +1,20 @@
+PHASE 1 — Understand How AI Apps Work
+
+Duration:
+1 day
+
+You only need practical understanding.
+
+Learn:
+
+What is GenAI
+What is an LLM
+What is GPT
+Tokens
+Prompt Engineering
+Context Window
+Streaming Responses
+Understand This Flow
+User → Prompt → AI Model → Response → UI
+
+That’s enough to start.
